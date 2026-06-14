@@ -1,0 +1,5 @@
+.env 
+-> maxfiylikni saqlash ya'ni xavfsizlik uchun
+__pycache__
+ -> kodni og'irlashtirmaslik uchun
+venv/

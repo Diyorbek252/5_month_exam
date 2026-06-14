@@ -1,0 +1,6 @@
+git init -> gitni osha vaqtda ishlayotgan projectga kiritadi
+git add . -> project ichidagi barcha fayllarni gitga tanishtiradi
+git commit -m 'comment' -> bu orqali kodlar saqlanadi va bunday keyingi o'zgarishlarda xatolik bo'lsa, commit qilingan joyga qaytish mumkin hisoblanadi
+git branch -M master -> bu orqali master branchga o'tib olinadi agarda boshqa bir branchda ishlanayotgan bo'lsa
+git remote add origin URL -> bu orqali manzil ko'rsatiladi
+git push -u origin master -> bu orqali project githubga push qilinadi 
